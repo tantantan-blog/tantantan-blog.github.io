@@ -1,0 +1,20 @@
+title: TantanTan
+description: TantanTan 的个人博客，记录论文阅读与 CTF 学习笔记。
+author_name: TantanTan
+bilibili: "_TantanTan_"
+baseurl: ""
+lang: zh-CN
+markdown: kramdown
+permalink: pretty
+
+defaults:
+  - scope:
+      path: "content/posts"
+    values:
+      layout: post
+      permalink: /notes/:basename/
+
+exclude:
+  - README.md
+  - _private
+  - "[鹤城杯 2021]easy_crypto"

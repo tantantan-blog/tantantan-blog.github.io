@@ -1,0 +1,15 @@
+# Local and editor files
+.DS_Store
+*.pem
+.env*
+/_private/
+
+# Jekyll build output
+/_site/
+/.jekyll-cache/
+/.sass-cache/
+/.bundle/
+/vendor/bundle/
+
+# Local CTF challenge material is not published with the public site.
+/\[鹤城杯 2021\]easy_crypto/

@@ -1,0 +1,17 @@
+{% assign topic = site.data.topics | where: "id", post.category | first %}
+<a class="post-item{% if include.preview %} illustrated{% endif %}" href="{{ post.url | relative_url }}" data-kind="{{ post.track | escape }}">
+  {% if include.preview %}
+    {% assign fallback = '/assets/' | append: post.track | append: '.svg' %}
+    {% if post.category == 'crypto' %}{% assign fallback = '/assets/crypto.svg' %}{% endif %}
+    <img class="thumbnail" loading="lazy" alt="" src="{{ post.cover | default: fallback | relative_url | escape }}">
+  {% endif %}
+  <div>
+    <h3>{{ post.title | escape }}</h3>
+    <div class="post-meta">
+      <span>{{ topic.name | default: post.category | escape }}</span>
+      <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%Y.%m.%d" }}</time>
+      {% if post.readingTime %}<span>{{ post.readingTime | escape }}</span>{% endif %}
+    </div>
+    {% if post.description %}<p>{{ post.description | escape }}</p>{% endif %}
+  </div>
+</a>

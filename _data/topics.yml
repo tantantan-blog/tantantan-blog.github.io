@@ -1,0 +1,8 @@
+- {id: natural-science, name: 自然科学, track: research}
+- {id: social-science, name: 社会科学, track: research}
+- {id: web, name: Web 安全, track: ctf}
+- {id: pwn, name: Pwn 二进制, track: ctf}
+- {id: reverse, name: Reverse 逆向工程, track: ctf}
+- {id: crypto, name: Crypto 密码学, track: ctf}
+- {id: misc, name: Misc 综合, track: ctf}
+- {id: ai, name: AI 相关, track: ctf}

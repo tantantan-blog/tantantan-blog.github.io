@@ -1,0 +1,27 @@
+---
+layout: default
+---
+<div class="reading-layout" data-reading-layout>
+<article class="post">
+  <header class="post-header">
+    <div class="post-meta">
+      {% assign topic = site.data.topics | where: "id", page.category | first %}
+      <span>{{ topic.name | default: page.category | escape }}</span>
+      <span>{{ page.date | date: "%Y/%m/%d" }}</span>
+      <span>{{ page.readingTime }}</span>
+    </div>
+    <h1>{{ page.title | escape }}</h1>
+    {% if page.description %}<p>{{ page.description }}</p>{% endif %}
+  </header>
+  <div class="post-body" id="article-content">
+    {{ content }}
+  </div>
+  <p class="back-link"><a href="{{ '/notes/' | relative_url }}">← 返回全部笔记</a></p>
+</article>
+<aside class="article-toc" aria-label="文章目录" data-toc hidden>
+  <details open>
+    <summary>文章目录</summary>
+    <nav aria-label="章节导航"><ol data-toc-list></ol></nav>
+  </details>
+</aside>
+</div>

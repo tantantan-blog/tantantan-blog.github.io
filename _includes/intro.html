@@ -1,0 +1,9 @@
+<dialog id="intro" aria-labelledby="intro-title">
+  <form method="dialog"><button aria-label="关闭" autofocus>×</button></form>
+  <h2 id="intro-title">无趣之人的自留地</h2>
+  <p>我是 {{ site.author_name }}。这里的笔记留给下一次碰到相同问题的我，也欢迎你来翻翻。</p>
+  <a href="{{ '/publications/' | relative_url }}">发表论文 <span>Publications ↗</span></a>
+  <a href="{{ '/research/' | relative_url }}">论文阅读 <span>自然科学与社会科学 ↗</span></a>
+  <a href="{{ '/ctf/' | relative_url }}">CTF 笔记 <span>备赛清单与解题复盘 ↗</span></a>
+  <a href="{{ '/about/' | relative_url }}">关于我 <span>写作原则 ↗</span></a>
+</dialog>

@@ -1,0 +1,25 @@
+<svg viewBox="0 0 540 324" width="540" height="324" xmlns="http://www.w3.org/2000/svg" font-family="Arial,sans-serif" fill="#233e55" text-anchor="middle">
+<rect width="540" height="324" rx="18" fill="#fcfdff"/>
+<defs>
+  <marker id="a" orient="auto" markerWidth="6" markerHeight="6" refX="5" refY="3"><path d="M0 0 6 3 0 6Z" fill="#657d96"/></marker>
+</defs>
+<title>FSPER-Net · 方法示意图</title>
+<g stroke-width="2" stroke="#657d96" fill="none" marker-end="url(#a)">
+<path d="M122 133H164V66H205"/><path d="M122 133H164V195H190"/>
+<path d="M336 66H457V111"/><path d="M328 195h25"/><path d="M456 195h1v-46"/><path d="M476 130h40"/>
+</g>
+<rect x="16" y="80" width="110" height="106" rx="11" stroke="#5e99c5" fill="#e3f0fe" stroke-width="2"/>
+<g fill="#5289c9"><rect x="32" y="99" width="17" height="23" rx="3"/><rect x="52" y="99" width="17" height="23" rx="3"/><rect x="72" y="99" width="17" height="23" rx="3"/><rect x="92" y="99" width="17" height="23" rx="3"/></g>
+<text x="71" y="146" font-weight="bold" font-size="17">RoBERTa</text><text x="71" y="167" font-size="15">Encoder</text>
+<rect x="206" y="40" width="130" height="51" rx="10" fill="#e4f2fd" stroke="#5e99c5" stroke-width="2"/>
+<text x="271" y="73" font-size="19" font-weight="bold">Classifier</text>
+<rect x="191" y="138" width="137" height="115" rx="10" fill="#e2f5f0" stroke="#62a699" stroke-width="2"/>
+<text x="259" y="164" font-size="18" font-weight="bold">Prototypes</text>
+<rect x="203" y="177" width="113" height="28" rx="5" fill="#fff"/><rect x="203" y="212" width="113" height="28" rx="5" fill="#fff"/>
+<text x="259" y="196" font-size="16">Centroids</text><text x="259" y="231" font-size="16">Descriptions</text>
+<rect x="354" y="171" width="103" height="49" rx="9" fill="#fff2d9" stroke="#ddb269" stroke-width="2"/>
+<text x="405" y="202" font-size="17" font-weight="bold">Routing</text>
+<circle cx="457" cy="130" r="18" fill="#f4f1ff" stroke="#9783c7" stroke-width="2"/>
+<path d="M448 130h18m-9-9v18" stroke="#7d64b8" stroke-width="3"/>
+<path d="M24 285H516" stroke="#d9e1e6"/><text x="270" y="308" font-size="15" fill="#5d778d">FSPER-Net  ·  Schematic overview</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 140">
+  <rect width="240" height="140" fill="#eef5fc"/>
+  <g stroke="#a2b8d3" stroke-width="1.2" fill="none"><path d="M56 45v65h23m-23-29h23m-23-27h23"/></g>
+  <path d="M40 24h19l5 6h22v21H40Z" fill="#4d83bc"/>
+  <path d="M39 33h49l-3 18H41Z" fill="#8db8e2"/>
+  <g stroke="#739bd0" stroke-width="1.4" fill="white"><rect x="79" y="46" width="111" height="18" rx="4"/><rect x="79" y="73" width="111" height="18" rx="4"/><rect x="79" y="100" width="111" height="18" rx="4"/></g>
+  <g font-family="Consolas,monospace" font-size="12" fill="#21496f"><text x="90" y="59">attachment/</text><text x="90" y="86">notes.md</text><text x="90" y="113">solve.py</text></g>
+</svg>

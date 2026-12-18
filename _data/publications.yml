@@ -1,0 +1,20 @@
+# 按 DOI 去重。online 采用期刊在线发表日，作者信息仅在读者请求引用时由 Crossref 提供。
+- id: mchkan
+  title: "MCHKAN: Semantic Multichannel Heatmap Encoding With Wavelet Kolmogorov–Arnold Networks for Malicious Network Traffic Detection"
+  journal: Journal of Electrical and Computer Engineering
+  online: "2026-10-26"
+  doi: 10.1155/jece/7291413
+  topic: 网络流量检测
+  summary: 将 70 项网络流量特征编排为四通道热图，展平后输入小波 KAN，评估异常检测与攻击类型分类。
+  figure: /assets/mchkan.svg
+  alt: 流量特征按四个语义通道编码，展平后送入小波 KAN 分类
+
+- id: fsper
+  title: "FSPER-Net: Fine-Grained Selective Prototype-Expert Routing for Long-Tailed Chinese Telecom Fraud Text Classification"
+  journal: Electronics
+  online: "2026-09-21"
+  doi: 10.3390/electronics15184337
+  topic: 电信诈骗识别
+  summary: 将中文诈骗话术的语义描述与样本聚类中心结合，按文本选择原型，辅助区分容易混淆的诈骗类型。
+  figure: /assets/fsper.svg
+  alt: 中文文本编码后分为主分类与双源原型两条路径，门控融合后得到分类结果

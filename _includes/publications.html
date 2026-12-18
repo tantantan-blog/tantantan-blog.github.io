@@ -1,0 +1,49 @@
+{% assign papers = site.data.publications | sort: "online" | reverse %}
+{% assign topics = papers | map: "topic" | uniq %}
+<section class="publications" id="publications" aria-labelledby="pub-heading">
+  <div class="heading">
+    {% if include.standalone %}
+    <h1 id="pub-heading">发表论文 <span lang="en">Publications</span></h1>
+    {% else %}
+    <h2 id="pub-heading">发表论文 <span lang="en">Publications</span></h2>
+    <a href="{{ '/publications/' | relative_url }}">全部论文 ↗</a>
+    {% endif %}
+  </div>
+  <div class="paper-tools">
+    <div class="tabs filter-tabs" role="group" aria-label="按研究主题筛选论文" hidden>
+      <button type="button" data-topic="" aria-pressed="true">全部 <small>{{ papers.size }}</small></button>
+      {% for topic in topics %}
+        {% assign group = papers | where: "topic", topic %}
+        <button type="button" data-topic="{{ topic | escape }}" aria-pressed="false">{{ topic | escape }} <small>{{ group.size }}</small></button>
+      {% endfor %}
+    </div>
+  </div>
+  {% for paper in papers %}
+  {% assign doi = "https://doi.org/" | append: paper.doi %}
+  <article class="paper" id="paper-{{ paper.id }}" data-topic="{{ paper.topic | escape }}">
+    {% if paper.figure %}
+    <a class="diagram" href="{{ paper.figure | relative_url }}" aria-label="放大{{ paper.topic | escape }}方法示意图">
+      <img src="{{ paper.figure | relative_url }}" width="540" height="324" alt="{{ paper.alt | escape }}">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m0-6-7 7m-3 9H4v-6m0 6 7-7"/></svg>
+    </a>
+    {% endif %}
+    <div class="paper-info">
+      <div class="venue"><time datetime="{{ paper.online }}" title="在线发表日期">{{ paper.online | date: "%Y.%m.%d" }}</time> <span lang="en">{{ paper.journal | escape }}</span></div>
+      <h3 lang="en"><a href="{{ doi }}">{{ paper.title | escape }}</a></h3>
+      <p class="paper-summary">{{ paper.summary | escape }}</p>
+      <div class="paper-links">
+        <a href="{{ doi }}">论文原文 ↗</a>
+        <a href="https://api.crossref.org/works/{{ paper.doi }}/transform/application/x-bibtex" data-bib>引用信息 ↗</a>
+        <button type="button" data-cite hidden>复制 BibTeX</button>
+        <span role="status"></span>
+      </div>
+    </div>
+  </article>
+  {% endfor %}
+  <dialog class="figure-view" aria-labelledby="figure-title">
+    <form method="dialog"><button aria-label="关闭示意图" autofocus>×</button></form>
+    <h3 id="figure-title"></h3>
+    <div><img alt=""></div>
+    <p></p>
+  </dialog>
+</section>

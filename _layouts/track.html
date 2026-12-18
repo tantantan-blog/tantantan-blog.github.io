@@ -1,0 +1,30 @@
+---
+layout: default
+---
+{% assign topics = site.data.topics | where: "track", page.track %}
+{% assign posts = site.pages | where_exp: "item", "item.path contains 'content/posts/'" | where: "track", page.track | sort: "date" | reverse %}
+<header class="page-hero">
+  <h1>{{ page.title }}</h1>
+  <p>{{ page.description }}</p>
+</header>
+<nav class="tabs division-index" aria-label="{{ page.title }}分类">
+  <a href="{{ page.url | relative_url }}" aria-current="location">全部 <small>{{ posts.size }}</small></a>
+  {% for topic in topics %}
+    {% assign entries = posts | where: "category", topic.id %}
+    <a href="#{{ topic.id }}">{{ topic.name }} <small>{{ entries.size }}</small></a>
+  {% endfor %}
+</nav>
+<div class="post-list" data-categories>
+  {% for topic in topics %}
+    {% assign entries = posts | where: "category", topic.id %}
+    <section id="{{ topic.id }}" class="category"{% if entries.size == 0 %} hidden{% endif %}>
+      <h2>{{ topic.name }}</h2>
+      {% for post in entries %}
+        {% include entry.html %}
+      {% else %}
+        <p class="empty">还没有发布{{ topic.name }}笔记。</p>
+      {% endfor %}
+    </section>
+  {% endfor %}
+  {% if posts.size == 0 %}<p class="empty">这个栏目还没有发布笔记。<a href="{{ '/notes/' | relative_url }}">查看归档 ↗</a></p>{% endif %}
+</div>
